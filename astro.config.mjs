@@ -38,7 +38,7 @@ import { remarkImageGrid } from "./src/plugins/remark-image-grid.js";
 export default defineConfig({
 	site: "https://laobideng321.github.io/Firefly-blog-lbd",
 
-	base: "/Firefly-blog-lbd",
+	// base: "/Firefly-blog-lbd", // 已注释，Netlify 部署在根路径不需要 base 配置
 	trailingSlash: "always",
 
 	// 图像优化配置
