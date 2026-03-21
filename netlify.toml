@@ -2,10 +2,12 @@
   publish = "dist"
   command = "pnpm build"
 
+# SPA 重定向 - 仅对非文件路径生效
 [[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
+  force = false
 
 [build.environment]
   NODE_VERSION = "22"
