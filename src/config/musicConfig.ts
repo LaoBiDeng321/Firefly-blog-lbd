@@ -135,7 +135,7 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 				name: "星间旅行 Interstellar Journey",
 				artist: "HOYO-MiX / 茶理理",
 				url: "/music/HOYO-MiX,茶理理 - 星间旅行 Interstellar Journey (中文版).mp3",
-				cover: "/assets/music/cover/xjlx.png",
+				cover: "/assets/music/cover/xjlv.png",
 				lrc: "/music/HOYO-MiX,茶理理 - 星间旅行 Interstellar Journey (中文版).lrc",
 			},
 			{
