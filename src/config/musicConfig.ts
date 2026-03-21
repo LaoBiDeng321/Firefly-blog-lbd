@@ -99,9 +99,9 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 			{
 				name: "不眠之夜",
 				artist: "张杰 / HOYO-MiX",
-				url: "/music/张杰，HOYO-MiX - 不眠之夜.mp3",
+				url: "/music/张杰-HOYO-MiX - 不眠之夜.mp3",
 				cover: "/assets/music/cover/bmzy.webp",
-				lrc: "/music/张杰，HOYO-MiX - 不眠之夜.lrc",
+				lrc: "/music/张杰-HOYO-MiX - 不眠之夜.lrc",
 			},
 			{
 				name: "拂晓 Proi Proi",
@@ -113,9 +113,9 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 			{
 				name: "何者",
 				artist: "谭晶 / HOYO-MiX",
-				url: "/music/谭晶，HOYO-MiX - 何者.mp3",
+				url: "/music/谭晶-HOYO-MiX - 何者.mp3",
 				cover: "/assets/music/cover/hz.webp",
-				lrc: "/music/谭晶，HOYO-MiX - 何者.lrc",
+				lrc: "/music/谭晶-HOYO-MiX - 何者.lrc",
 			},
 			{
 				name: "日冕 Coronal Radiance",
@@ -134,16 +134,16 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 			{
 				name: "星间旅行 Interstellar Journey",
 				artist: "HOYO-MiX / 茶理理",
-				url: "/music/HOYO-MiX，茶理理 - 星间旅行 Interstellar Journey (中文版).mp3",
+				url: "/music/HOYO-MiX,茶理理 - 星间旅行 Interstellar Journey (中文版).mp3",
 				cover: "/assets/music/cover/xjlx.png",
-				lrc: "/music/HOYO-MiX，茶理理 - 星间旅行 Interstellar Journey (中文版).lrc",
+				lrc: "/music/HOYO-MiX,茶理理 - 星间旅行 Interstellar Journey (中文版).lrc",
 			},
 			{
 				name: "昔涟",
 				artist: "张韶涵 / HOYO-MiX",
-				url: "/music/张韶涵，HOYO-MiX - 昔涟.mp3",
+				url: "/music/张韶涵-HOYO-MiX - 昔涟.mp3",
 				cover: "/assets/music/cover/xl.webp",
-				lrc: "/music/张韶涵，HOYO-MiX - 昔涟.lrc",
+				lrc: "/music/张韶涵-HOYO-MiX - 昔涟.lrc",
 			},
 			{
 				name: "野火 Wildfire",
