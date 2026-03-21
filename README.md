@@ -27,7 +27,7 @@
 **[简体中文](README.md)** | **[繁體中文](docs/README.zh-TW.md)** | **[English](README.en.md)** | **[日本語](docs/README.ja.md)** | **[Русский](docs/README.ru.md)**
 
 🚀 快速指南：
->[**🖥️我的博客**](https://laobideng321.github.io/Firefly-blog-lbd)
+>[**🖥️我的博客**](https://firefly-blog-lbd.netlify.app)
 
 ⚡ 静态站点生成：基于 Astro 的超快加载速度和 SEO 优化
 

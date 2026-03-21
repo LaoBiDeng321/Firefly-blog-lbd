@@ -36,7 +36,7 @@ import { remarkImageGrid } from "./src/plugins/remark-image-grid.js";
 
 // https://astro.build/config
 export default defineConfig({
-	site: "https://laobideng321.github.io/Firefly-blog-lbd",
+	site: "https://firefly-blog-lbd.netlify.app",
 
 	// base: "/Firefly-blog-lbd", // 已注释，Netlify 部署在根路径不需要 base 配置
 	trailingSlash: "always",

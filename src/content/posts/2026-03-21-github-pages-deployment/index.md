@@ -2,7 +2,7 @@
 title: 要部署到 GitHub 了
 published: 2026-03-21
 description: "本地博客弄好了，准备部署到 GitHub Pages。"
-image: "./cover.avif"
+image: "./firefly2.avif"
 tags: ["GitHub", "部署"]
 category: 日常
 draft: false
