@@ -100,7 +100,7 @@ const managerConfigStr = JSON.stringify({
     audio.style.display = 'none';
     document.body.appendChild(audio);
 
-    // ── State ────────────────────────────────────────────────
+    // ── State ───────────────────────────────────────────────
     var state = {
         playlist: [],
         currentIndex: 0,
@@ -116,6 +116,34 @@ const managerConfigStr = JSON.stringify({
         initializing: false,
         error: null
     };
+
+    // ── Persistent state helpers ─────────────────────────────
+    var STORAGE_KEY = 'music-player-state';
+    
+    function savePlaybackState() {
+        try {
+            var stateToSave = {
+                currentIndex: state.currentIndex,
+                currentTime: audio.currentTime,
+                playMode: state.playMode
+            };
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(stateToSave));
+        } catch (e) {
+            console.warn('[MusicManager] Failed to save playback state:', e);
+        }
+    }
+    
+    function loadPlaybackState() {
+        try {
+            var saved = localStorage.getItem(STORAGE_KEY);
+            if (saved) {
+                return JSON.parse(saved);
+            }
+        } catch (e) {
+            console.warn('[MusicManager] Failed to load playback state:', e);
+        }
+        return null;
+    }
 
     // Map config playMode string to number
     if (config.playMode === 'random') state.playMode = 2;
@@ -222,6 +250,9 @@ const managerConfigStr = JSON.stringify({
             state.isPlaying = false;
             emit('fm:play-state', { isPlaying: false });
         }
+        
+        // Save state when track changes
+        savePlaybackState();
     }
 
     // ── Playback controls ────────────────────────────────────
@@ -337,6 +368,11 @@ const managerConfigStr = JSON.stringify({
                 emit('fm:lrc-index', { index: idx });
             }
         }
+        
+        // Save playback state periodically (every 5 seconds)
+        if (Math.floor(ct) % 5 === 0) {
+            savePlaybackState();
+        }
     });
 
     audio.addEventListener('ended', function () {
@@ -373,6 +409,15 @@ const managerConfigStr = JSON.stringify({
                 if (state.playMode === 2) {
                     startIndex = Math.floor(Math.random() * state.playlist.length);
                 }
+                
+                // Try to restore playback state
+                var savedState = loadPlaybackState();
+                if (savedState) {
+                    if (savedState.currentIndex >= 0 && savedState.currentIndex < state.playlist.length) {
+                        startIndex = savedState.currentIndex;
+                        console.log('[MusicManager] Restoring saved track index:', startIndex);
+                    }
+                }
 
                 state.initialized = true;
                 console.log('[MusicManager] Initialized, startIndex:', startIndex);
@@ -385,6 +430,14 @@ const managerConfigStr = JSON.stringify({
                 });
 
                 loadTrack(startIndex, false);
+                
+                // Restore playback position after track loads
+                if (savedState && savedState.currentIndex === startIndex && savedState.currentTime) {
+                    audio.addEventListener('loadedmetadata', function() {
+                        audio.currentTime = savedState.currentTime;
+                        console.log('[MusicManager] Restored playback position:', savedState.currentTime);
+                    }, { once: true });
+                }
             } else {
                 state.initialized = true;
                 console.warn('[MusicManager] No tracks in playlist');
