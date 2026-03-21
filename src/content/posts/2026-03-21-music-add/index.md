@@ -1,8 +1,8 @@
 ---
 title: 博客音乐库又扩充了
-published: 2026-03-21 20:00:00
+published: 2026-03-21 04:00:00
 description: "今天又给博客音乐播放器添加了几首新歌，都是《崩坏：星穹铁道》的原声音乐。"
-image: "./music.png"
+image: ""
 tags: ["音乐", "日常"]
 category: 日常
 draft: false

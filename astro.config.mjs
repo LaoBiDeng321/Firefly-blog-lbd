@@ -41,9 +41,6 @@ export default defineConfig({
 	// base: "/Firefly-blog-lbd", // 已注释，Netlify 部署在根路径不需要 base 配置
 	trailingSlash: "always",
 
-	// 时区配置：设置为 Asia/Shanghai (UTC+8)
-	timezone: "Asia/Shanghai",
-
 	// 图像优化配置
 	image: {
 		// 全局响应式布局

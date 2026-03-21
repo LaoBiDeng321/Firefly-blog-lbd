@@ -1,6 +1,6 @@
 ---
 title: 搭建了自己的 Firefly 博客
-published: 2026-03-21 10:00:00
+published: 2026-03-21 01:00:00
 description: "今天终于把个人博客搭建好了，记录一下这个小成就。"
 image: "./firefly1.avif"
 tags: ["建站前的准备"]
