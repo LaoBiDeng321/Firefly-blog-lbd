@@ -1,6 +1,6 @@
 ---
 title: 转战 Netlify 了
-published: 2026-03-21
+published: 2026-03-21 18:30:00
 description: "GitHub Pages 对国内网络不太友好，改用了 Netlify 部署。"
 image: "./firefly3.avif"
 tags: ["建站前的准备"]
