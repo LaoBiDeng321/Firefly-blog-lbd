@@ -1,6 +1,6 @@
 ---
 title: Nothing
-published: 2026-03-22 01·:00:00
+published: 2026-03-22 01:00:00
 description: "今日无事"
 image: ""
 tags: ["今日无事"]
